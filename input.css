@@ -1,0 +1,73 @@
+
+    @import "tailwindcss";
+    @config "./tailwind.config.js";
+
+    @theme {
+      --font-stack: "Stack Sans Text", sans-serif;
+      --breakpoint-sm: 32rem;
+      --breakpoint-md: 56rem;
+--color-*:initial;
+     
+     
+
+      /*Color Palette*/
+     --color-mypink-10: #ffd6e6;   /* light pink */
+--color-mypink-50: #ff8fbf;   /* main brand pink */
+--color-mypink-80: #d94f8c;   /* deep, richer pink */
+
+
+      /*Grayscale for elements*/
+      --color-mygrey-0: #ffffff;
+      --color-mygrey-5: #F2F2F2;
+      --color-mygrey-10: #e5e5e5;
+      --color-mygrey-20: #cccccc;
+      --color-mygrey-30: #b3b3b3;
+      --color-mygrey-40: #999999;
+      --color-mygrey-50: #808080;
+      --color-mygrey-60: #666666;
+      --color-mygrey-70: #4d4d4d;
+     --color-mygrey-80: #333333;
+      --color-mygrey-90: #1a1a1a;
+      --color-mygrey-100: #000000;
+
+
+
+
+    }
+
+
+/* DESKTOP underline animation */
+.navlink {
+  @apply relative;
+}
+
+.navlink::after {
+  content: '';
+  @apply absolute left-0 -bottom-1 h-[2px] w-0 bg-black transition-all duration-300;
+}
+
+/* Only show underline on desktop and larger */
+@media (min-width: 640px) { /* sm: breakpoint */
+  .navlink:hover::after {
+    width: 100%;
+  }
+}
+
+/* MOBILE ONLY (below sm:) – hover turns text pink */
+@media (max-width: 639px) {
+  .navlink:hover {
+    @apply text-mypink-80;
+  }
+}
+
+h1{
+  @apply p-10 text-2xl font-bold text-mygrey-90;  
+}
+
+.home h2{
+  @apply  text-xl font-semibold text-mypink-80 underline underline-offset-4;
+}
+
+.home p{
+  @apply text-mygrey-90 font-light;  
+}

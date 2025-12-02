@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+    <title>Lapin Studio | Collectibles </title>
+  </head>
+  <body class="min-h-screen flex flex-col font-stack ">
+    <div class="">
+ <div class="bg-mygrey-0">
+  <header class="sm:flex sm:items-center sm:justify-between max-w-screen-xl mx-auto">
+    
+    <!-- Logo + Brand + Hamburger -->
+    <div class="flex items-center p-2 w-full">
+      <!-- Logo -->
+      <img 
+        src="images/lapin-icon.svg" 
+        alt="Lapin Studio Logo" 
+        width="52" 
+        height="75"
+        srcset="images/lapin-icon.svg"
+      >
+
+      <!-- Brand text: smaller, right next to logo -->
+      <span class=" ml-2 text-xl whitespace-nowrap">
+        Lapin Studio
+      </span>
+
+      <!-- Hamburger (mobile only, pushed to far right) -->
+      <svg 
+        id="hamburger" 
+        class="ml-auto h-8 w-8 stroke-black cursor-pointer sm:hidden"
+        xmlns="http://www.w3.org/2000/svg" 
+        viewBox="0 0 22 22"
+      >
+        <line x1="3" y1="7"  x2="19" y2="7"  stroke-width="2" stroke-linecap="round" />
+        <line x1="3" y1="11" x2="19" y2="11" stroke-width="2" stroke-linecap="round" />
+        <line x1="3" y1="15" x2="19" y2="15" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <!-- Nav -->
+    <nav 
+      id="primaryNav" 
+      class="hidden flex-col bg-mygrey-0
+             sm:bg-transparent sm:flex sm:flex-row sm:items-center sm:pr-2 sm:gap-6"
+    >
+      <a 
+        href="index.html" 
+        class="navlink  block w-full px-4 py-2 border-b border-mygrey-100 
+               whitespace-nowrap sm:border-b-0 sm:w-auto sm:px-0 sm:py-0 sm:hover:bg-transparent"
+      >
+        Home
+      </a>
+
+      <a 
+        href="collectibles.html" 
+        class="navlink text-mypink-80 block w-full px-4 py-2 border-b border-mygrey-100 
+               whitespace-nowrap sm:border-b-0 sm:w-auto sm:px-0 sm:py-0 sm:hover:bg-transparent"
+      >
+        Collectibles
+      </a>
+
+      <a 
+        href="order.html" 
+        class="navlink block w-full px-4 py-2 border-b border-mygrey-100  
+               whitespace-nowrap sm:border-b-0 sm:w-auto sm:px-0 sm:py-0 sm:hover:bg-transparent"
+      >
+        Order
+      </a>
+
+      <a 
+        href="profile.html" 
+        class="navlink  block w-full px-4 py-2 
+               whitespace-nowrap sm:w-auto sm:px-0 sm:py-0 sm:hover:bg-transparent"
+      >
+        Profile
+      </a>
+    </nav>
+
+  </header>
+</div>
+
+<main>
+  <h1>Collectibles</h1>
+
+<div id="lapin" class="grid gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 max-w-7xl items-center justify-center mx-auto p-6"></div>
+
+<dialog id="mydialog" class="w-5/6 max-w-96 rounded-md backdrop:backdrop-opacity-55 m-auto">
+  <!-- header -->
+  <div class="bg-grey-60 flex justify-between border-b border-mygrey-80 px-2 py-2 text-2xl">
+    <h2 id="name" class="text-mygrey-100 font-semibold"></h2>
+    <button class="cursor-pointer text-mygrey-50 hover:text-mygrey-80">X</button>
+  </div>
+
+  <!-- body -->
+  <div class="p-4 space-y-3">
+    <img id="photo" class="w-full rounded" alt="">
+    <p id="desc" class="text-mygrey-80"></p>
+    <p id="price" class="text-mygrey-80 font-semibold"></p>
+    <p id="quantity" class="text-mygrey-80"></p>
+  </div>
+</dialog>
+
+
+
+
+</main>
+
+
+    
+    </div>
+    <footer class="mt-auto">
+
+    </footer>
+  </body>
+
+  <script src="navigation.js" type="module"></script>
+ 
+
+<script src="data/scripts.js" type="module"></script>  
+</html>
